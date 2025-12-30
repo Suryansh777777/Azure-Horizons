@@ -93,9 +93,9 @@ export default function Hero() {
              {/* Using a placeholder gradient to represent the yacht silhouette for now if image fails */}
             <div className="w-full h-full flex items-end justify-center">
                  <img 
-                    src="/hero-yacht.png" 
+                    src="/images/hero-yacht.png" 
                     alt="Luxury Yacht" 
-                    className="max-w-[90%] md:max-w-[90vw] object-contain drop-shadow-2xl translate-y-10"
+                    className="max-w-[95%] md:max-w-[85vw] object-contain drop-shadow-[0_20px_50px_rgba(0,0,0,0.8)] translate-y-10"
                  />
             </div>
         </div>

@@ -12,42 +12,42 @@ const features = [
     title: "Infinity Pool",
     description: "Merge with the horizon in our temperature-controlled infinity pool.",
     detail: "Main Deck Aft",
-    color: "bg-blue-900", // Placeholder for Image
+    image: "/images/onboard-pool.png",
   },
   {
     id: 2,
     title: "Sky Lounge",
     description: "Panoramic views paired with a curated selection of rare vintages.",
     detail: "Bridge Deck",
-    color: "bg-purple-900",
+    image: "/images/onboard-sky.png",
   },
   {
     id: 3,
     title: "Master Suite",
     description: "A sanctuary of silence with private terrace and panoramic glazing.",
     detail: "Owner's Deck",
-    color: "bg-slate-800",
+    image: "/images/onboard-suite.png",
   },
   {
     id: 4,
     title: "Gourmet Galley",
     description: "Michelin-grade facilities for our world-class culinary team.",
     detail: "Main Deck",
-    color: "bg-orange-900",
+    image: "https://images.unsplash.com/photo-1556910103-1c02745aae4d?q=80&w=2000&auto=format&fit=crop",
   },
   {
     id: 5,
     title: "Water Toys",
     description: "From jet skis to submersible scooters, adventure awaits.",
     detail: "Lower Deck Beach Club",
-    color: "bg-teal-900",
+    image: "https://images.unsplash.com/photo-1517524008436-bbdb41eef793?q=80&w=2000&auto=format&fit=crop",
   },
   {
     id: 6,
     title: "Sun Deck",
     description: "Jacuzzi, sunpads, and open-air cinema under the stars.",
     detail: "Sun Deck",
-    color: "bg-sky-900",
+    image: "https://images.unsplash.com/photo-1563720233215-6de12543e3f4?q=80&w=2000&auto=format&fit=crop",
   },
 ];
 
@@ -111,14 +111,22 @@ export default function Onboard() {
             {features.map((feature, i) => (
                 <div 
                     key={feature.id}
-                    className={`absolute inset-0 w-full h-full transition-opacity duration-700 ease-in-out ${feature.color} flex items-center justify-center ${i === activeFeature ? "opacity-100" : "opacity-0"}`}
+                    className={`absolute inset-0 w-full h-full transition-opacity duration-700 ease-in-out flex items-center justify-center ${i === activeFeature ? "opacity-100" : "opacity-0"}`}
                 >
-                    {/* Placeholder for Image */}
-                    <div className="text-white/10 font-serif text-9xl select-none">
+                    {/* Background Image */}
+                    <img 
+                        src={feature.image} 
+                        alt={feature.title} 
+                        className="absolute inset-0 w-full h-full object-cover"
+                    />
+
+                    {/* Placeholder for Item Number (Subtle) */}
+                    <div className="relative text-white/10 font-serif text-9xl select-none z-10">
                          {i + 1}
                     </div>
+
                     {/* Overlay Gradient */}
-                    <div className="absolute inset-0 bg-gradient-to-l from-transparent to-navy-light mix-blend-multiply"></div>
+                    <div className="absolute inset-0 bg-gradient-to-l from-transparent to-navy-light mix-blend-multiply z-20"></div>
                 </div>
             ))}
         </div>

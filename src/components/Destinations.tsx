@@ -12,7 +12,7 @@ const destinations = [
     y: 35, // % from top
     description: "Amalfi Coast to Greek Isles",
     season: "May - Sept",
-    image: "#", // Placeholder
+    image: "https://images.unsplash.com/photo-1533105079780-92b9be482077?q=80&w=2000&auto=format&fit=crop",
     gradient: "from-blue-900 to-teal-900",
   },
   {
@@ -22,7 +22,7 @@ const destinations = [
     y: 45,
     description: "St. Barths, Bahamas, BVIs",
     season: "Nov - April",
-    image: "#",
+    image: "https://images.unsplash.com/photo-1548574505-5e239809ee19?q=80&w=2000&auto=format&fit=crop",
     gradient: "from-orange-900/50 to-pink-900/50",
   },
   {
@@ -32,28 +32,28 @@ const destinations = [
     y: 65,
     description: "Fiji, Tahiti, Bora Bora",
     season: "Year Round",
-    image: "#",
+    image: "https://images.unsplash.com/photo-1505881502353-a1986add3732?q=80&w=2000&auto=format&fit=crop",
     gradient: "from-cyan-900/50 to-blue-900/50",
   },
   {
-     id: "arctic",
-     name: "Arctic & Fjords",
-     x: 52,
-     y: 15,
-     description: "Norway to Svalbard",
-     season: "June - August",
-     image: "#",
-     gradient: "from-slate-900 to-gray-800",
+    id: "arctic",
+    name: "Arctic & Fjords",
+    x: 52,
+    y: 15,
+    description: "Norway to Svalbard",
+    season: "June - August",
+    image: "https://images.unsplash.com/photo-1520769945061-0a448c4638ee?q=80&w=2000&auto=format&fit=crop",
+    gradient: "from-slate-900 to-gray-800",
   },
   {
-     id: "asia",
-     name: "SE Asia",
-     x: 75,
-     y: 45,
-     description: "Raja Ampat, Phuket",
-     season: "Nov - April",
-     image: "#",
-     gradient: "from-emerald-900/50 to-teal-900/50",
+    id: "asia",
+    name: "SE Asia",
+    x: 75,
+    y: 45,
+    description: "Raja Ampat, Phuket",
+    season: "Nov - April",
+    image: "https://images.unsplash.com/photo-1589197331516-4d845f3ebdf1?q=80&w=2000&auto=format&fit=crop",
+    gradient: "from-emerald-900/50 to-teal-900/50",
   }
 ];
 

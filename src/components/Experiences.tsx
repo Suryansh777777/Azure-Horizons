@@ -15,6 +15,7 @@ const experiences = [
     colSpan: "md:col-span-2",
     rowSpan: "md:row-span-2",
     gradient: "from-orange-900/40 to-red-900/40",
+    image: "/images/exp-gourmet.png",
   },
   {
     id: 2,
@@ -23,6 +24,7 @@ const experiences = [
     colSpan: "md:col-span-1",
     rowSpan: "md:row-span-1",
     gradient: "from-cyan-900/40 to-blue-900/40",
+    image: "/images/exp-watersports.png",
   },
   {
     id: 3,
@@ -31,6 +33,7 @@ const experiences = [
     colSpan: "md:col-span-1",
     rowSpan: "md:row-span-1",
     gradient: "from-emerald-900/40 to-teal-900/40",
+    image: "/images/exp-wellness.png",
   },
   {
     id: 4,
@@ -39,6 +42,7 @@ const experiences = [
     colSpan: "md:col-span-1",
     rowSpan: "md:row-span-2",
     gradient: "from-purple-900/40 to-indigo-900/40",
+    image: "/images/exp-shore.png",
   },
   {
     id: 5,
@@ -47,6 +51,7 @@ const experiences = [
     colSpan: "md:col-span-2",
     rowSpan: "md:row-span-1",
     gradient: "from-yellow-900/40 to-amber-900/40",
+    image: "/images/exp-cinema.png",
   },
 ];
 
@@ -94,8 +99,17 @@ export default function Experiences() {
           <div
             key={exp.id}
             ref={(el) => { cardsRef.current[i] = el }} // Correctly assign ref to array element
-            className={`relative group overflow-hidden border border-white/10 glass-card bg-gradient-to-br ${exp.gradient} ${exp.colSpan} ${exp.rowSpan} cursor-none`}
+            className={`relative group overflow-hidden border border-white/10 glass-card bg-navy-light ${exp.colSpan} ${exp.rowSpan} cursor-none`}
           >
+            {/* Image Background */}
+            <div 
+                className="absolute inset-0 bg-cover bg-center transition-transform duration-1000 group-hover:scale-110"
+                style={{ backgroundImage: `url(${exp.image})` }}
+            ></div>
+
+            {/* Gradient Overlay */}
+            <div className={`absolute inset-0 bg-gradient-to-br ${exp.gradient} opacity-60 group-hover:opacity-40 transition-opacity duration-500 z-10`}></div>
+
             {/* Content Container */}
             <div className="absolute inset-0 p-8 flex flex-col justify-end z-20 transition-transform duration-500 group-hover:-translate-y-2">
                 <h3 className="font-serif text-3xl text-white mb-2">{exp.title}</h3>
@@ -106,9 +120,6 @@ export default function Experiences() {
 
             {/* Hover Shine Effect */}
             <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:animate-shine z-30 pointer-events-none"></div>
-            
-            {/* Subtle Zoom on Image/Bg */}
-            <div className={`absolute inset-0 bg-gradient-to-br ${exp.gradient} opacity-50 group-hover:scale-110 transition-transform duration-1000 ease-out z-10`}></div>
           </div>
         ))}
       </div>

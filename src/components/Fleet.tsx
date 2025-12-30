@@ -14,7 +14,7 @@ const yachts = [
     length: "85m",
     guests: "12 Guests",
     price: "€1.2M / week",
-    image: "/yacht-1.png",
+    image: "/images/fleet-sovereign.png",
   },
   {
     id: 2,
@@ -22,7 +22,7 @@ const yachts = [
     length: "72m",
     guests: "10 Guests",
     price: "€950k / week",
-    image: "/yacht-1.png",
+    image: "/images/fleet-bliss.png",
   },
   {
     id: 3,
@@ -30,7 +30,7 @@ const yachts = [
     length: "65m",
     guests: "12 Guests",
     price: "€850k / week",
-    image: "/yacht-1.png",
+    image: "/images/fleet-phantom.png",
   },
   {
     id: 4,
@@ -38,7 +38,7 @@ const yachts = [
     length: "90m",
     guests: "16 Guests",
     price: "€1.5M / week",
-    image: "/yacht-1.png",
+    image: "/images/fleet-horizon.png",
   },
   {
     id: 5,
@@ -46,7 +46,7 @@ const yachts = [
     length: "60m",
     guests: "10 Guests",
     price: "€700k / week",
-    image: "/yacht-1.png",
+    image: "/images/fleet-serenity.png",
   },
 ];
 
